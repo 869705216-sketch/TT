@@ -1,0 +1,8 @@
+{
+  "name": "Butterfly Magic Mirror",
+  "description": "A high-fidelity AR experience where magical butterflies land on you using AI-powered body tracking and Gemini-generated aesthetics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
